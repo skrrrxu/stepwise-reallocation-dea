@@ -1,0 +1,7 @@
+numpy>=2.0
+scipy>=1.13
+pandas>=2.2
+pyyaml>=6.0
+highspy>=1.10        # linear programs (HiGHS)
+clarabel>=0.9        # convex quadratic programs of the selection stages
+pyscipopt>=5.0       # bilinear programs (SCIP, spatial branch-and-bound)

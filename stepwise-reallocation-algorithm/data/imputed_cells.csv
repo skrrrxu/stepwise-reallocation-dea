@@ -1,0 +1,11 @@
+port,variable,imputed_value,neighbours
+Changde,cargo_capacity_10kt,2454.4357142857143,Changsha; Changzhou; Benbu; Nanchang; Anqing; Huizhou; Hefei
+Jiujiang,berth_length_m,18170.14285714286,Dongguan; Chongqing; Hong Kong; Yueyang; Wuhan; Wuhu; Yichang
+Jiujiang,cargo_capacity_10kt,12675.514285714287,Dongguan; Chongqing; Yueyang; Wuhan; Wuhu; Yichang; Nanjing
+Wuhu,container_capacity_10kTEU,461.04285714285714,Nanjing; Jiujiang; Hong Kong; Wuhan; Foshan; Jingzhou; Huangshi
+Hefei,berth_length_m,4873.285714285715,Zhaoqing; Yangzhou; Changde; Jingzhou; Huangshi; Nanchang; Chuzhou
+Fuyang,container_capacity_10kTEU,22.16857142857143,Huizhou; Liuzhou; Benbu; Changzhou; Anqing; Changsha; Changde
+Benbu,berth_length_m,3623.714285714286,Anqing; Zhongshan; Changzhou; Nanning; Changde; Changsha; Fuyang
+Hong Kong,cargo_capacity_10kt,12761.285714285714,Chongqing; Wuhu; Nanjing; Wuhan; Dongguan; Foshan; Jingzhou
+Macao,cargo_capacity_10kt,1386.3642857142856,Fuyang; Liuzhou; Huizhou; Benbu; Changzhou; Anqing; Changsha
+Macao,container_capacity_10kTEU,22.16857142857143,Liuzhou; Huizhou; Benbu; Changzhou; Changde; Anqing; Changsha

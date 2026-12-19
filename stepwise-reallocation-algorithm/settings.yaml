@@ -1,0 +1,30 @@
+# Settings of Algorithm 1. The values are those of the solver-settings table of the paper.
+
+data:
+  file: data/ports_2022.csv
+  unit_column: port
+  group_column: region            # allocation groups = planning jurisdictions
+  inputs: [berth_length_m, cargo_capacity_10kt, container_capacity_10kTEU]
+  desirable: [cargo_throughput_10kt, container_throughput_10kTEU]
+  undesirable: [co2_kt]
+
+focal_units: [Fuyang, Liuzhou]    # Algorithm 1 is run once for each of them
+
+target:
+  variance_explained: 0.90        # components are retained until this share is reached;
+                                  # eta_bar is the smallest retained eigenvalue
+
+model:
+  eps_fraction: 0.1               # eps = eps_fraction * eps_star, with eps_star from Stage 0
+  eps0: 1.0e-4                    # positivity constant (units of the data)
+  sigma: 0.10                     # largest share of change of an adjusting unit
+  tol: 1.0e-6                     # tolerance between stages and for layer membership
+  max_rounds: 10                  # round cap T_max
+  budget: false                   # true = budget variant for the undesirable output
+  kappa: 0.0                      # budget rate (budget variant only)
+
+solver:
+  gap: 1.0e-6                     # relative optimality gap of the branch-and-bound
+  time_limit: 60                  # seconds for one bilinear program
+  feasibility_tol: 1.0e-9
+  seed: 0
