@@ -1,7 +1,7 @@
-# Stepwise reallocation with endogenous frontier updating — code of Algorithm 1
+# Stepwise-reallocation data envelopment analysis for port capacity planning — code of Algorithm 1
 
-This folder contains the code of Algorithm 1 of the paper *Stepwise-reallocation data envelopment
-analysis with endogenous frontier updating*, its settings, and the data it is run on (34 ports of
+This folder contains the code of Algorithm 1 of the paper *Stepwise-reallocation data envelopment 
+analysis for port capacity planning*, its settings, and the data it is run on (34 ports of
 the Yangtze River and Pearl River economic belts, 2022).
 
 It contains the procedure only: the stratification, the target selection, the inverse step, the
