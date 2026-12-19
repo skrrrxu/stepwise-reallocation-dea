@@ -81,7 +81,7 @@ solution is a global optimum and the gap is 0 (`bound attained (linear program)`
 Otherwise the stage is solved by the spatial branch-and-bound of SCIP and the gap of the solver is
 recorded.
 
-The results in `results/` were obtained with Python 3.13, NumPy 2.5, SciPy 1.18, HiGHS 1.16
+The results were obtained with Python 3.13, NumPy 2.5, SciPy 1.18, HiGHS 1.16
 (`highspy`), Clarabel 0.11 and SCIP 10 (PySCIPOpt 6.3).
 
 ## Licence
