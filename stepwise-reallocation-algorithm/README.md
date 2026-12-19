@@ -27,9 +27,7 @@ On Windows, write `py -m pip install -r requirements.txt` and `py run.py`.
 | `python run.py --budget 0` | the budget variant with rate `kappa = 0` (any rate can be given) |
 
 A run of the two focal ports takes a few seconds. It prints the target, the receiving group and
-the layer of the focal unit in every round, and writes the outputs to `results/<unit>/`
-(budget variant: `results_budget_<kappa>/<unit>/`). The folder `results/` holds the outputs of
-`python run.py` with the settings as they are.
+the layer of the focal unit in every round.
 
 ## Where each line of Algorithm 1 is
 
