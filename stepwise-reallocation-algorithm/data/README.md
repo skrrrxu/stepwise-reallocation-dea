@@ -14,7 +14,7 @@
 | `container_throughput_10kTEU` | desirable output y2 | 10,000 TEU |
 | `co2_kt` | undesirable output b1 | 1,000 t |
 
-Source: China Ports Yearbook 2023 (figures for 2022), except for the following.
+Source: China Ports Yearbook 2023 (figures for 2022) at https://www.tjnjdata.com/Yearbook/zhongguo-gangkou-nianjian-2023.html, except for the following.
 
 * The yearbook does not report ten input cells. They are imputed by the k-nearest-neighbours
   imputer with k = 7, uniform weights and the Euclidean distance over the observed variables in
